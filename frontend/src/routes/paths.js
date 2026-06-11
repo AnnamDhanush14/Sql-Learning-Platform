@@ -1,0 +1,18 @@
+export const PATHS = {
+  landing: '/',
+  login: '/login',
+  register: '/register',
+  app: '/app',
+  dashboard: '/app/dashboard',
+  levels: '/app/levels',
+  levelDetail: (id) => `/app/levels/${id || ':id'}`,
+  sandbox: '/app/sandbox',
+  tutor: '/app/tutor',
+  achievements: '/app/achievements',
+  challenges: '/app/challenges',
+  leaderboards: '/app/leaderboards',
+  analytics: '/app/analytics',
+  profile: '/app/profile',
+  notifications: '/app/notifications',
+  settings: '/app/settings',
+};

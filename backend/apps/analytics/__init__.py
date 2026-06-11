@@ -1,0 +1,1 @@
+# django analytics application package
